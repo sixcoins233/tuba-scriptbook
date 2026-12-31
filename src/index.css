@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    background-color: #0b0d12;
+    color: #f4f1ea;
+    overflow: hidden;
+  }
+}
+
+/* Dark warm-gold scrollbars harmonizing with TubaTable */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 18, 26, 0.55);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(180, 142, 78, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 173, 95, 0.65);
+}
+
+.script-font-sm {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.script-font-md {
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.script-font-lg {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.script-font-xl {
+  font-size: 20px;
+  line-height: 1.85;
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.live-dot {
+  animation: softPulse 2.4s ease-in-out infinite;
+}
